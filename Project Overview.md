@@ -26,7 +26,7 @@ Banks don't just carry default risk on individual MSME loans they carry exposure
 This project asks that question directly: not "will this borrower default," but "what does this whole book lose in a bad year, and is the capital held against it enough?" That's the core work I sought to automate.
 ## Running it
 
-Open `Copy_of_Projectipynb.ipynb` in Google Colab and run all cells top to bottom 
+Open `Main_Project_File.ipynb` in Google Colab and run all cells top to bottom 
 Phase 1 (portfolio construction) must be completed before Phase 2 (simulation) can run, 
 since Phase 2 loads the CSV Phase 1 generates.*NOTE* in real-world use case, forgo Phase 1 and upload data CSV directly into Phase 2 to generate results
 
